@@ -102,7 +102,7 @@ impl Default for Settings {
             tab_width: DEFAULT_TAB_WIDTH,
             insert_spaces: true,
             line_numbers: true,
-            word_wrap: false,
+            word_wrap: true,
             ui_theme: UiTheme::default(),
             code_theme_light: DEFAULT_CODE_THEME_LIGHT.to_string(),
             code_theme_dark: DEFAULT_CODE_THEME_DARK.to_string(),
